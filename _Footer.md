@@ -1,2 +1,2 @@
-***
-_**Hand-e-Mapper** maintained by [Christopher Hartley](https://github.com/cnhartley), [Adin Miller](https://github.com/atmill), and [Haikal Saliba](https://github.com/hsaliba)_
+_**Hand-e-Mapper** project maintained by [Christopher Hartley](https://github.com/cnhartley), [Adin Miller](https://github.com/atmill), and [Haikal Saliba](https://github.com/hsaliba)._
+_A collaboration between [California Polytechnic State University, San Luis Obispo, CA](http://www.calpoly.edu/) and [Intel, Corp.](http://www.intel.com/)_
